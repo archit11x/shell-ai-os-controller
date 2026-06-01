@@ -92,7 +92,7 @@ youtube-transcript-api>=0.6.0
 yt-dlp>=2024.1.0              # youtube download (shell_downloader, shell_youtube_summary)
 sentence-transformers>=2.2.0  # semantic search in brain/memory_core
 rank-bm25>=0.2.2              # optional BM25 lexical retrieval for Project RAG v2
-scikit-learn>=1.3.0           # classifiers in brain/predictive_engine
+scikit-learn>=1.7.2           # classifiers in brain/predictive_engine
 docker>=7.1.0                 # optional future container backend for secure sandbox
 deep-translator>=1.11.4       # alternate translation backend (shell_translator)
 
