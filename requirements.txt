@@ -118,7 +118,7 @@ yfinance>=0.2.0               # stock price fetcher (shell_stock)
 
 
 # ── Testing ─────────────────────────────────────────────────────────
-pytest>=7.0.0
+pytest>=9.0.3
 pytest-asyncio>=0.21.0
 pytest-timeout>=2.0.0
 
