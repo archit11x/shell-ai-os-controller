@@ -3,12 +3,12 @@
 # Governance
 
 Shell AI OS Controller starts as a creator-led open-source project by
-**mdshoebking**. The governance model should mature as contributors, plugin
+**Archit Mishra**. The governance model should mature as contributors, plugin
 authors, and maintainers join.
 
 ## Current Model
 
-- Creator/maintainer: mdshoebking.
+- Creator/maintainer: Archit Mishra.
 - Default decision mode: maintainer review.
 - Security decisions override feature requests.
 - Dangerous automation remains disabled unless explicitly reviewed.

@@ -20,7 +20,7 @@ The old detailed guide is kept below for API key setup and manual troubleshootin
 # Shell AI - Detailed Setup Notes
 
 Welcome.
-Shell AI OS Controller 1.0.0 is a desktop AI assistant project created by `mdshoebking`.
+Shell AI OS Controller 1.0.0 is a desktop AI assistant project created by `Archit Mishra`.
 Agar aapko **ABC** bhi nahi aati coding ki, tab bhi aap ise 10 minute mein chala lenge.
 
 Bas niche diye gaye steps ko **ek-ek karke** follow karein. Dimag lagane ki zarurat nahi hai, sab likha hai!
@@ -256,7 +256,7 @@ Sab kuch set hai! Ab magic dekhein.
    🎤 Voice selected: Aoede (persona=Hinglish)
    ✅ Realtime TTS used for voice announcement
    ```
-   matlab Shell ready hai. Aoede short startup message bolegi, jaise **"Shell OS 1.0.0 online. Created by mdshoebking."**
+   matlab Shell ready hai. Aoede short startup message bolegi, jaise **"Shell OS 1.0.0 online. Created by Archit Mishra."**
 
 ## Option B: Direct agent only (Voice-only mode)
 ```bash

@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
-<h1 align="center">Hi, I'm mdshoebking</h1>
+<h1 align="center">Hi, I'm Archit Mishra</h1>
 
 <p align="center">
   AI Developer · Open Source Builder · Automation Engineer
@@ -12,11 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdshoebking?tab=followers">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/mdshoebking?style=for-the-badge&logo=github">
+  <a href="https://github.com/archit11x?tab=followers">
+    <img alt="GitHub followers" src="https://img.shields.io/github/followers/archit11x?style=for-the-badge&logo=github">
   </a>
-  <a href="https://github.com/mdshoebking">
-    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=mdshoebking&style=for-the-badge&color=0ea5e9">
+  <a href="https://github.com/archit11x">
+    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=archit11x&style=for-the-badge&color=0ea5e9">
   </a>
 </p>
 
@@ -95,16 +95,16 @@ developer-tools
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mdshoebking&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdshoebking&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=archit11x&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=archit11x&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=mdshoebking&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=archit11x&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mdshoebking&theme=tokyonight&no-frame=true&column=6" alt="GitHub trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=archit11x&theme=tokyonight&no-frame=true&column=6" alt="GitHub trophies">
 </p>
 
 ## What I Like Building
@@ -119,9 +119,7 @@ developer-tools
 
 ## Contact
 
-- GitHub: [@mdshoebking](https://github.com/mdshoebking)
-- Main project: Shell AI OS Controller
-- Collaboration: Open to AI tools, automation, and developer-infrastructure work
+- GitHub: [@archit11x](https://github.com/archit11x)
 
 ---
 

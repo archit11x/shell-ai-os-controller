@@ -37,7 +37,7 @@ def test_creator_credit_is_visible_and_hardcoded():
     ]
 
     for path in visible_files:
-        assert "mdshoebking" in _read(path), path
+        assert "Archit Mishra" in _read(path), path
 
 
 def test_hype_phrases_removed_from_user_visible_surfaces():
@@ -81,6 +81,6 @@ def test_prompt_surfaces_use_grounded_addressing():
         ]
     )
 
-    assert "created by mdshoebking" in joined.lower()
+    assert "created by archit mishra" in joined.lower()
     assert "Default addressing: 'Master'" not in joined
     assert "STATUS: ONLINE" not in joined

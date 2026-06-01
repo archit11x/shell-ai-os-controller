@@ -52,7 +52,7 @@ from PyQt6.QtWidgets import (
 )
 
 APP_VERSION = "1.0.0"
-APP_CREATOR = "mdshoebking"
+APP_CREATOR = "Archit Mishra"
 
 from shell_ui.design_tokens import C, T, S, R, M, SH, accent_text_color, glass_card_qss
 

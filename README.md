@@ -24,7 +24,7 @@
 
 <p align="center">
   <strong>Version:</strong> 1.0.0 ·
-  <strong>Creator:</strong> mdshoebking ·
+  <strong>Creator:</strong> Archit Mishra ·
   <strong>License:</strong> Apache-2.0 ·
   <strong>Primary OS:</strong> Windows 10/11
 </p>
@@ -651,7 +651,7 @@ private screenshots. See [SECURITY.md](SECURITY.md).
 Shell AI OS Controller is released under the **Apache License 2.0**
 (`Apache-2.0`).
 
-Copyright 2026 **mdshoebking**.
+Copyright 2026 **Archit Mishra**.
 
 See:
 
@@ -662,7 +662,7 @@ See:
 
 ## Credits
 
-Built by **mdshoebking**.
+Built by **Archit Mishra**.
 
 This project is being prepared as an open-source AI desktop automation platform
 with a focus on safety, clarity, and beginner-friendly setup.

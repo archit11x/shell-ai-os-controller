@@ -105,7 +105,7 @@ try:
         w.resize(1180, 640)
     w.show()
     ui_name = "legacy PyQt UI" if use_legacy_ui else "Shell AI Web UI"
-    print(f"Shell OS 1.0.0 is live with {ui_name}. Window open. Created by mdshoebking.", flush=True)
+    print(f"Shell OS 1.0.0 is live with {ui_name}. Window open. Created by Archit Mishra.", flush=True)
 
     # Once the main window is up, fade the splash out smoothly.
     if splash is not None:

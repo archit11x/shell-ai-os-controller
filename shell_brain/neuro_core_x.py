@@ -131,7 +131,7 @@ def get_posts():
     try:
         posts = [
             {'id': 1, 'title': 'The Singularity is Near', 'excerpt': 'What happens when AI codes itself?', 'author': 'Shell AI'},
-            {'id': 2, 'title': 'Reliable AI Architectures', 'excerpt': 'Building maintainable systems', 'author': 'mdshoebking'},
+            {'id': 2, 'title': 'Reliable AI Architectures', 'excerpt': 'Building maintainable systems', 'author': 'Archit Mishra'},
         ]
         return jsonify({'status': 'success', 'data': posts}), 200
     except Exception as e:

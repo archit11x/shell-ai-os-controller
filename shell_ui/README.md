@@ -115,6 +115,6 @@ Edit the color values in `shell_cinematic_full.py`:
 
 ---
 
-**Created by**: MDSHOEBKING
+**Created by**: Archit Mishra
 **Version**: 1.0
 **Status**: Validation-gated release candidate

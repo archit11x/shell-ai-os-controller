@@ -43,7 +43,7 @@
     <rect width="162" height="42" rx="12" fill="#101923" stroke="#ffffff" stroke-opacity="0.16"/>
     <text x="22" y="27" fill="#F7FBFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Version 1.0.0</text>
     <rect x="178" width="212" height="42" rx="12" fill="#101923" stroke="#70E8FF" stroke-opacity="0.20"/>
-    <text x="200" y="27" fill="#F7FBFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Built by mdshoebking</text>
+    <text x="200" y="27" fill="#F7FBFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Built by Archit Mishra</text>
     <rect x="406" width="142" height="42" rx="12" fill="#101923" stroke="#ffffff" stroke-opacity="0.16"/>
     <text x="428" y="27" fill="#F7FBFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Apache-2.0</text>
   </g>

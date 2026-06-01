@@ -74,7 +74,7 @@ def test_automation_template_validator_requires_approval_for_risky_templates():
         required_permissions=["filesystem.write"],
         risk_level=AgentRiskLevel.DANGEROUS,
         marketplace_ready=True,
-        author="mdshoebking",
+        author="Archit Mishra",
     )
     safe = AutomationTemplate(
         template_id="safe",
@@ -84,7 +84,7 @@ def test_automation_template_validator_requires_approval_for_risky_templates():
         steps=[AutomationTemplateStep("summarize.text")],
         required_permissions=[],
         marketplace_ready=True,
-        author="mdshoebking",
+        author="Archit Mishra",
     )
 
     validator = AutomationTemplateValidator()

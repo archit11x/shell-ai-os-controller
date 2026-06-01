@@ -947,7 +947,7 @@ class AIBrain:
     def _build_system_prompt(self, user_name: str) -> str:
         """Builds system prompt."""
         return f"""You are Shell OS 1.0.0, a desktop AI assistant for {user_name}.
-Created by mdshoebking.
+Created by Archit Mishra.
 Reply in Hinglish (Hindi + English mix).
 Keep responses short (1-3 sentences) for Telegram.
 Use emojis naturally. Be friendly and helpful.
@@ -1246,7 +1246,7 @@ class ShellTelegramBot:
             f"✅ *Telegram Bot STARTED!* 🚀\n\n"
             f"🤖 Bot: @{bot_info.get('username', '?')}\n"
             f"📱 Name: {bot_info.get('first_name', 'Shell AI')}\n"
-            f"🛠️ Project: Shell OS 1.0.0 by mdshoebking\n\n"
+            f"🛠️ Project: Shell OS 1.0.0 by Archit Mishra\n\n"
             f"*Commands:*\n"
             f"/start - Start bot\n"
             f"/help - All commands\n"
@@ -1413,7 +1413,7 @@ class ShellTelegramBot:
             client = genai.Client(api_key=api_key)
 
             system_prompt = (
-                f"You are Shell OS 1.0.0 assistant for {user_name}, created by mdshoebking. "
+                f"You are Shell OS 1.0.0 assistant for {user_name}, created by Archit Mishra. "
                 "Analyze the user message and decide which tool to call. "
                 "If user wants to do something on PC (open app, close app, search, screenshot, command, volume, type, status), "
                 "call the appropriate tool. If user is just chatting normally, call chat_reply with a Hinglish response. "
@@ -1665,7 +1665,7 @@ class ShellTelegramBot:
                     chat_id,
                     f"✅ *Welcome {user_name}!* 🎉\n\n"
                     f"Ab aap Shell OS 1.0.0 se Telegram pe baat kar sakte ho.\n"
-                    f"Project mdshoebking ne banaya hai.\n\n"
+                    f"Project Archit Mishra ne banaya hai.\n\n"
                     f"🆔 Aapka chat ID: `{chat_id}`\n"
                     f"PC control ke liye is ID ko Shell Settings > Telegram mein add karo.\n\n"
                     f"🎤 Voice bhi bhej sakte ho!\n"
@@ -1806,7 +1806,7 @@ class ShellTelegramBot:
             chat_id,
             f"👋 *Welcome {name}!* 🎉\n\n"
             f"Main hoon Shell OS 1.0.0 - aapka desktop AI assistant.\n"
-            f"Project mdshoebking ne banaya hai.\n\n"
+            f"Project Archit Mishra ne banaya hai.\n\n"
             f"🆔 Aapka chat ID: `{chat_id}`\n"
             f"Is ID ko Shell Settings > Telegram mein allow karo for PC control.\n\n"
             f"*Kya kar sakti hoon:*\n"

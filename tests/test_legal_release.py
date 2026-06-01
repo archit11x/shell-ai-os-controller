@@ -11,7 +11,7 @@ def _read(path: str) -> str:
 def test_apache_license_files_present():
     assert "Apache License" in _read("LICENSE")
     assert "Version 2.0" in _read("LICENSE")
-    assert "Copyright 2026 mdshoebking" in _read("NOTICE")
+    assert "Copyright 2026 Archit Mishra" in _read("NOTICE")
     assert "Apache-2.0" in _read("LEGAL.md")
     assert "Apache-2.0" in _read("THIRD_PARTY_NOTICES.md")
 

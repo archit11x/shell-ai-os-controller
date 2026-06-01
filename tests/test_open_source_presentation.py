@@ -71,7 +71,7 @@ def test_profile_strategy_and_readme_exist():
     assert "AI Developer" in profile
     assert "Open Source Builder" in profile
     assert "Automation Engineer" in profile
-    assert "mdshoebking" in strategy
+    assert "archit11x" in strategy
     assert "Pinned Repository Plan" in strategy
 
 

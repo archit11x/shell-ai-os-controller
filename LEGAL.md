@@ -61,7 +61,7 @@ What they are not promised:
 ## Compliance Setup Added
 
 - `LICENSE`: full Apache-2.0 license text.
-- `NOTICE`: project copyright notice for mdshoebking.
+- `NOTICE`: project copyright notice for Archit Mishra.
 - `THIRD_PARTY_NOTICES.md`: dependency and integration audit notes.
 - `README.md`: license section updated.
 - `package.json`: SPDX license metadata updated to `Apache-2.0`.

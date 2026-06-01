@@ -16,7 +16,7 @@ import traceback
 
 # =============================================================================
 # Shell AI core runtime.
-# Creator: mdshoebking
+# Creator: Archit Mishra
 # Real capability claims only: configured providers, tools, and voice paths.
 # =============================================================================
 
@@ -1290,7 +1290,7 @@ class Assistant(Agent):
         # Monitor loaded tools
         tool_names = [getattr(t, 'name', getattr(t, '__name__', 'unknown')) for t in self.tools] if self.tools else []
         print(f"\n  AGENT TOOLS LOADED ({len(tool_names)}): {tool_names}")
-        logger.info("Shell OS 1.0.0 | Created by mdshoebking | %d tools loaded", len(tool_names))
+        logger.info("Shell OS 1.0.0 | Created by Archit Mishra | %d tools loaded", len(tool_names))
 
 # =============================================================================
 # 🚀 SECTION 6: ENTRYPOINT (GEMINI REALTIME SESSION)
@@ -1846,7 +1846,7 @@ async def entrypoint(ctx: agents.JobContext):
             )
 
             persona_hint = (
-                f"You are Shell OS 1.0.0, an AI assistant created by mdshoebking. "
+                f"You are Shell OS 1.0.0, an AI assistant created by Archit Mishra. "
                 f"Reply in 1-3 short lines in {_lang_desc}. "
                 f"{_gender_hint} "
                 f"You have access to tools but this specific turn is TEXT-ONLY — "
@@ -1986,7 +1986,7 @@ async def entrypoint(ctx: agents.JobContext):
     # Startup message logic
     import random
     greetings = [
-        "Shell OS 1.0.0 online. Created by mdshoebking.",
+        "Shell OS 1.0.0 online. Created by Archit Mishra.",
         "Shell ready. Voice, chat, and configured tools are available.",
         "Shell OS 1.0.0 active. Boliye, kya kaam karna hai?",
         "Runtime connected. I will only claim actions after real tool confirmation.",

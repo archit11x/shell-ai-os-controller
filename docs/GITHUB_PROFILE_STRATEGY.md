@@ -12,10 +12,10 @@ GitHub shows a profile README when:
 - You create a public repository with the same name as your GitHub username.
 - That repository has a root `README.md`.
 
-For username `mdshoebking`, create:
+For username `archit11x`, create:
 
 ```text
-repo name: mdshoebking
+repo name: archit11x
 file: README.md
 ```
 
@@ -41,19 +41,19 @@ AI Developer building open-source automation tools and desktop AI systems.
 
 ## Username Recommendation
 
-Current username `mdshoebking` is usable and brandable because it is personal,
+Current username `archit11x` is usable and brandable because it is personal,
 memorable, and already matches the creator credit in this project.
 
 Do not rename unless you want a more product/company-style brand.
 
 Possible future alternatives:
 
-- `mdshoebking-ai`
-- `shoebking-labs`
-- `mdshoebking-labs`
+- `archit11x-ai`
+- `archit11x-labs`
+- `architmishra-labs`
 - `shell-ai-labs`
 
-Recommendation: keep `mdshoebking` for now. It is best for personal AI
+Recommendation: keep `archit11x` for now. It is best for personal AI
 developer branding.
 
 ## Pinned Repository Plan

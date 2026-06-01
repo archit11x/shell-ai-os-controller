@@ -242,7 +242,7 @@ class AvatarMenu(QWidget):
         )
         header.addWidget(self.big_avatar, 0, Qt.AlignmentFlag.AlignHCenter)
 
-        name_lbl = QLabel("mdshoebking")
+        name_lbl = QLabel("Archit Mishra")
         name_lbl.setAlignment(Qt.AlignmentFlag.AlignHCenter)
         name_lbl.setStyleSheet(
             f"background:transparent; border:none; color:{C.text}; "

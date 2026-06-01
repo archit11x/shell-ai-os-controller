@@ -10,7 +10,7 @@ configured.
 
 Recommended first-run sequence:
 
-1. Splash: Shell AI OS Controller v1.0.0, created by mdshoebking.
+1. Splash: Shell AI OS Controller v1.0.0, created by Archit Mishra.
 2. Health check: Python runtime, packages, audio, browser, OCR, API keys.
 3. Beginner setup: reply language, voice mode, optional API providers.
 4. Safety setup: explain remote control, terminal execution, and automation

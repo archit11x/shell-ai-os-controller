@@ -7,7 +7,7 @@ unrestricted "god mode" agent.
 """
 
 APP_VERSION = "1.0.0"
-APP_CREATOR = "mdshoebking"
+APP_CREATOR = "Archit Mishra"
 
 
 behavior_prompts = f"""

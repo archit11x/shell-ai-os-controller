@@ -209,7 +209,7 @@ export class GeminiLiveService {
     const activePersonality =
       storedPersonality && storedPersonality.trim() !== ''
         ? storedPersonality
-        : `- **Creator:** mdshoebking.\n- **Tone:** Witty, Hinglish-friendly.\n- **Rule:** Never sound like a support bot. You are the Ghost in the machine.\n- **Your Profile:** Shell AI local profile.`
+        : `- **Creator:** Archit Mishra.\n- **Tone:** Witty, Hinglish-friendly.\n- **Rule:** Never sound like a support bot. You are the Ghost in the machine.\n- **Your Profile:** Shell AI local profile.`
 
     const SHELL_SYSTEM_INSTRUCTION = `
 # 👁️ Shell AI — YOUR INTELLIGENT COMPANION (Project JARVIS)

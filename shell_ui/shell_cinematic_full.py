@@ -20,7 +20,7 @@ from datetime import datetime
 # an exception is swallowed (e.g. missing `pandas` metadata on this host).
 logger = logging.getLogger("shell_ui")
 APP_VERSION = "1.0.0"
-APP_CREATOR = "mdshoebking"
+APP_CREATOR = "Archit Mishra"
 APP_CREDIT = f"Created by {APP_CREATOR}"
 
 _ui_dir = os.path.dirname(os.path.abspath(__file__))

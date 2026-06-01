@@ -478,7 +478,7 @@ EXTREMELY IMPORTANT JSON RULES:
                 "<span>Secure checkout</span><span>Easy returns</span><span>Live support</span>"
                 "</div></section>"
                 "</main>"
-                "<footer id='contact' class='site-footer'><small>Built with Shell OS 1.0.0 by mdshoebking</small></footer>"
+                "<footer id='contact' class='site-footer'><small>Built with Shell OS 1.0.0 by Archit Mishra</small></footer>"
             ).format(title=title, intent=intent)
 
         if archetype == "restaurant":
@@ -497,7 +497,7 @@ EXTREMELY IMPORTANT JSON RULES:
                 "</div></section>"
                 "<section id='story'><h2>Our Story</h2><p>Crafted for memorable evenings, rooted in local ingredients.</p></section>"
                 "</main>"
-                "<footer id='reserve' class='site-footer'><small>Bookings page built with Shell OS 1.0.0 by mdshoebking</small></footer>"
+                "<footer id='reserve' class='site-footer'><small>Bookings page built with Shell OS 1.0.0 by Archit Mishra</small></footer>"
             ).format(title=title, intent=intent)
 
         if archetype == "blog":
@@ -535,7 +535,7 @@ EXTREMELY IMPORTANT JSON RULES:
                 "</div></section>"
                 "<section id='pricing'><h2>Pricing</h2><div class='feature-list'><span>Starter</span><span>Growth</span><span>Enterprise</span></div></section>"
                 "</main>"
-                "<footer id='contact' class='site-footer'><small>Launch page built with Shell OS 1.0.0 by mdshoebking</small></footer>"
+                "<footer id='contact' class='site-footer'><small>Launch page built with Shell OS 1.0.0 by Archit Mishra</small></footer>"
             ).format(title=title, intent=intent)
 
         if archetype == "agency":
@@ -594,7 +594,7 @@ EXTREMELY IMPORTANT JSON RULES:
             "<article class='card'><h3>Fast delivery</h3><p>Generated instantly with safe fallback.</p></article>"
             "</div></section>"
             "</main>"
-            "<footer id='contact' class='site-footer'><small>Built with Shell OS 1.0.0 by mdshoebking</small></footer>"
+            "<footer id='contact' class='site-footer'><small>Built with Shell OS 1.0.0 by Archit Mishra</small></footer>"
         ).format(title=title, heading=heading, intent=intent, cta=cta)
 
     def _fallback_js_logic(self, archetype: str) -> str:

@@ -9,7 +9,7 @@ anything is marked publishable.
 
 Current version: `1.0.0`
 
-Project creator: `mdshoebking`
+Project creator: `Archit Mishra`
 
 License: `Apache-2.0`
 

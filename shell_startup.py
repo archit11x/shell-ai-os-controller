@@ -114,7 +114,7 @@ def _print_banner(results: dict):
     print()
     print("=" * 55)
     print("   SHELL AI 1.0.0 — SYSTEM STARTUP")
-    print("   Created by mdshoebking")
+    print("   Created by Archit Mishra")
     print("=" * 55)
 
     # Config warnings

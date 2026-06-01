@@ -178,7 +178,7 @@ def check_marketplace_template(findings: list[Finding]) -> dict[str, Any]:
         steps=[AutomationTemplateStep("summarize.document", requires_approval=False)],
         required_permissions=["filesystem.read"],
         marketplace_ready=True,
-        author="mdshoebking",
+        author="Archit Mishra",
     )
     risky = AutomationTemplate(
         template_id="desktop-control",
@@ -189,7 +189,7 @@ def check_marketplace_template(findings: list[Finding]) -> dict[str, Any]:
         required_permissions=["desktop.control"],
         risk_level=AgentRiskLevel.DANGEROUS,
         marketplace_ready=True,
-        author="mdshoebking",
+        author="Archit Mishra",
     )
     safe_findings = validator.validate(safe)
     risky_decision = validator.marketplace_decision(risky)

@@ -33,7 +33,7 @@
 - Hardened one-click install, repair, and launch scripts for Windows.
 - Added production diagnostics report output under `.shell_runtime/`.
 - Kept unsafe automation, code writing, remote unauthenticated control, and Telegram terminal execution disabled by default.
-- Standardized UI branding to Shell OS 1.0.0 and creator credit `mdshoebking`.
+- Standardized UI branding to Shell OS 1.0.0 and creator credit `Archit Mishra`.
 - Prepared Apache-2.0 licensing, NOTICE, third-party notices, security policy, and beginner-friendly legal report.
 - Added GitHub Actions CI, security, dependency review, release packaging, artifact attestation, and repository audit workflows.
 - Added developer, architecture, API, troubleshooting, FAQ, advanced usage, roadmap, and community documentation.
